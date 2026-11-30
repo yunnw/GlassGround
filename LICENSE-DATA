@@ -1,0 +1,20 @@
+GlassGround dataset license
+
+Copyright (c) 2026 The GlassGround Authors
+
+The GlassGround dataset (the screenshots, the wearable camera images and the
+annotations under datasets/) is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+You may share and adapt the dataset for non-commercial purposes, provided that
+you give appropriate credit and indicate if changes were made. The full
+license text is available at:
+
+    https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Third-party application interfaces, trademarks and content that appear in the
+screenshots and camera images remain the property of their respective owners
+and are included for research purposes only.
+
+The code in this repository is licensed separately under the MIT License
+(see LICENSE).

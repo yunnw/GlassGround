@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use GlassGround, please cite the paper below."
+title: "GlassGround"
+type: software
+license: MIT
+repository-code: "https://github.com/yunnw/GlassGround"
+url: "https://huggingface.co/datasets/yunnwa/GlassGround"
+authors:
+  - given-names: Yun
+    family-names: Wang
+  - given-names: Siyue
+    family-names: Sun
+  - given-names: Jiaying
+    family-names: Du
+  - given-names: Xinyi
+    family-names: Wei
+  - given-names: Xiaoming
+    family-names: Zhai
+  - given-names: Zhenlin
+    family-names: An
+  - given-names: Ninghao
+    family-names: Liu
+preferred-citation:
+  type: article
+  title: "GlassGround: GUI Grounding Beyond Native Screenshots with Egocentric Wearable Vision"
+  journal: "arXiv preprint arXiv:2611.33760"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.33760"
+  authors:
+    - given-names: Yun
+      family-names: Wang
+    - given-names: Siyue
+      family-names: Sun
+    - given-names: Jiaying
+      family-names: Du
+    - given-names: Xinyi
+      family-names: Wei
+    - given-names: Xiaoming
+      family-names: Zhai
+    - given-names: Zhenlin
+      family-names: An
+    - given-names: Ninghao
+      family-names: Liu

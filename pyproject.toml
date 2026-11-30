@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glassground"
+version = "1.0.0"
+description = "Evaluation code for GlassGround, a GUI grounding benchmark on egocentric wearable camera images"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+conditions = ["numpy>=2.2", "opencv-python==5.0.0.93"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2611.33760"
+Dataset = "https://huggingface.co/datasets/yunnwa/GlassGround"
+Repository = "https://github.com/yunnw/GlassGround"
