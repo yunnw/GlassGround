@@ -218,7 +218,11 @@ datasets/
 
 ## Live Headset Prototype
 
-<!-- demo video -->
+
+
+https://github.com/user-attachments/assets/42f54e41-5aac-4230-b5c6-d9a2067c1c5b
+
+
 
 ![Frames from the demo video: (a) spoken request, (b) grounding overlay and rectified view, (c) step verification](assets/prototype.png)
 
